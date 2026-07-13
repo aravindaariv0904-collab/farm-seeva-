@@ -1,11 +1,15 @@
-# Farm Seeva 🌱
+[![Deploy to Netlify](https://www.netlify.com/img/deploy/button.svg)](https://aravind-aariv-farmseeva.netlify.app)\n\n# 🌾 Farm Seeva Client Prototype 🌱
 
-**Farm Seeva** is a comprehensive, multilingual mobile application for Indian farmers that serves as a one-stop ecosystem for AI-driven crop recommendations, financial planning, market analysis, and government scheme integration. The app's core mission is to empower farmers with data-driven insights to maximize yield, profitability, and sustainability.
+[![CI Status](https://github.com/aravindaariv0904-collab/farm-seeva-/actions/workflows/ci.yml/badge.svg)](https://github.com/aravindaariv0904-collab/farm-seeva-/actions)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://opensource.org/licenses/MIT)
+[![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react)](https://react.dev/)
+[![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat&logo=vite)](https://vitejs.dev/)
+
+**Farm Seeva Client Prototype** is a comprehensive, multilingual mobile-first web application frontend designed for Indian farmers. It serves as a static UI prototype for the full-stack [FARMSEVVA Monorepo](https://github.com/aravindaariv0904-collab/FARMSEVVA), proving the user onboarding flows, language configurations, and local-first UI layouts.
 
 ---
 
 ## 🚀 Features
-
 - **Multilingual Support**: Choose from various Indian languages to ensure the app is accessible to farmers across different regions.
 - **Secure Authentication**: Phone number-based login using secure OTP verification.
 - **Farmer Profile & Setup**: Comprehensive onboarding collecting farm size, soil test results (pH, macronutrients, micronutrients), and preferred cropping systems.
@@ -17,8 +21,9 @@
 - **Government Schemes**: Explore and apply for agricultural schemes and subsidies.
 - **Actionable Recommendations**: AI-driven suggestions based on soil health and weather patterns.
 
-## 🛠️ Technical Stack
+---
 
+## 🛠️ Technical Stack
 - **Frontend Framework**: React 18
 - **Build Tool**: Vite
 - **Routing**: React Router DOM (v6)
@@ -26,8 +31,9 @@
 - **Icons**: Lucide React
 - **Architecture**: Context API for global state management (e.g., `LanguageContext`).
 
-## 📁 Project Structure
+---
 
+## 📁 Project Structure
 ```text
 farm-seeva/
 ├── public/                 # Static assets (favicon, etc.)
@@ -44,39 +50,27 @@ farm-seeva/
 └── vite.config.js          # Vite configuration
 ```
 
+---
+
 ## 🔧 Installation & Setup
 
-To run this project locally, follow these steps:
+### Prerequisites
+Make sure you have Node.js 18+ installed on your system.
 
-1. **Clone the repository** (if you haven't already):
-   ```bash
-   git clone <repository-url>
-   cd farm-seeva
-   ```
+### Installation
+```bash
+git clone https://github.com/aravindaariv0904-collab/farm-seeva-.git
+cd farm-seeva-
+npm install
+```
 
-2. **Install dependencies**:
-   ```bash
-   npm install
-   ```
-
-3. **Start the development server**:
-   ```bash
-   npm run dev
-   ```
-
-4. **Open in Browser**:
-   Open [http://localhost:5173](http://localhost:5173) to view it in your browser.
-
-## 🎨 Design System
-
-Farm Seeva uses a consistent, nature-inspired design system:
-- **Primary Color**: Terra Green (`#10b981` / `#059669`)
-- **Secondary Highlights**: Harvest Gold (`#f59e0b`) & Soil Brown (`#78350f`)
-- **Backgrounds**: Slate grays and soft whites for a clean "glassmorphism" look ensuring readability in outdoor environments.
-- **Typography**: Clean, sans-serif fonts optimized for mobile readability.
-
-## 📄 License
-This project is proprietary and confidential.
+### Start Development Server
+```bash
+npm run dev
+```
+Open [http://localhost:5173](http://localhost:5173) in your web browser.
 
 ---
-*Built with ❤️ to empower the farmers of India.*
+
+## 📄 License
+This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
